@@ -1,2 +1,3 @@
 Create signup page useing html,css.
-Create signup servlet also
+*After the self learning sign up interface created in the jsp file.
+ 
